@@ -1,0 +1,11 @@
+Faktor,Tingkat_Pengaruh
+distance_variance,0.19416047799671143
+distance_miles,0.19268267287743876
+years_experience,0.17141217715445375
+month,0.14042647274238537
+truck_age,0.08858822704954714
+load_type_Refrigerated,0.034506415600004836
+booking_type_Dedicated,0.028769501553006335
+customer_type_Dedicated,0.02666616349453588
+customer_type_Spot,0.025119173968116887
+booking_type_Spot,0.02366963809387241

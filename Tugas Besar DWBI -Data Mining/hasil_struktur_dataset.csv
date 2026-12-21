@@ -1,0 +1,76 @@
+Nama Tabel,Nama Kolom,Tipe Data,Jumlah Data Terisi,Jumlah Data Kosong
+Loads,load_id,str,85410,0
+Loads,customer_id,str,85410,0
+Loads,route_id,str,85410,0
+Loads,load_date,str,85410,0
+Loads,load_type,str,85410,0
+Loads,weight_lbs,int64,85410,0
+Loads,pieces,int64,85410,0
+Loads,revenue,float64,85410,0
+Loads,fuel_surcharge,float64,85410,0
+Loads,accessorial_charges,int64,85410,0
+Loads,load_status,str,85410,0
+Loads,booking_type,str,85410,0
+Trips,trip_id,str,85410,0
+Trips,load_id,str,85410,0
+Trips,driver_id,str,83696,1714
+Trips,truck_id,str,83738,1672
+Trips,trailer_id,str,83730,1680
+Trips,dispatch_date,str,85410,0
+Trips,actual_distance_miles,int64,85410,0
+Trips,actual_duration_hours,float64,85410,0
+Trips,fuel_gallons_used,float64,85410,0
+Trips,average_mpg,float64,85410,0
+Trips,idle_time_hours,float64,85410,0
+Trips,trip_status,str,85410,0
+Delivery Events,event_id,str,170820,0
+Delivery Events,load_id,str,170820,0
+Delivery Events,trip_id,str,170820,0
+Delivery Events,event_type,str,170820,0
+Delivery Events,facility_id,str,170820,0
+Delivery Events,scheduled_datetime,str,170820,0
+Delivery Events,actual_datetime,str,170820,0
+Delivery Events,detention_minutes,int64,170820,0
+Delivery Events,on_time_flag,bool,170820,0
+Delivery Events,location_city,str,170820,0
+Delivery Events,location_state,str,170820,0
+Drivers,driver_id,str,150,0
+Drivers,first_name,str,150,0
+Drivers,last_name,str,150,0
+Drivers,hire_date,str,150,0
+Drivers,termination_date,str,26,124
+Drivers,license_number,str,150,0
+Drivers,license_state,str,150,0
+Drivers,date_of_birth,str,150,0
+Drivers,home_terminal,str,150,0
+Drivers,employment_status,str,150,0
+Drivers,cdl_class,str,150,0
+Drivers,years_experience,int64,150,0
+Trucks,truck_id,str,120,0
+Trucks,unit_number,int64,120,0
+Trucks,make,str,120,0
+Trucks,model_year,int64,120,0
+Trucks,vin,str,120,0
+Trucks,acquisition_date,str,120,0
+Trucks,acquisition_mileage,int64,120,0
+Trucks,fuel_type,str,120,0
+Trucks,tank_capacity_gallons,int64,120,0
+Trucks,status,str,120,0
+Trucks,home_terminal,str,120,0
+Routes,route_id,str,58,0
+Routes,origin_city,str,58,0
+Routes,origin_state,str,58,0
+Routes,destination_city,str,58,0
+Routes,destination_state,str,58,0
+Routes,typical_distance_miles,int64,58,0
+Routes,base_rate_per_mile,float64,58,0
+Routes,fuel_surcharge_rate,float64,58,0
+Routes,typical_transit_days,int64,58,0
+Customers,customer_id,str,200,0
+Customers,customer_name,str,200,0
+Customers,customer_type,str,200,0
+Customers,credit_terms_days,int64,200,0
+Customers,primary_freight_type,str,200,0
+Customers,account_status,str,200,0
+Customers,contract_start_date,str,200,0
+Customers,annual_revenue_potential,int64,200,0
